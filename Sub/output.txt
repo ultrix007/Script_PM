@@ -1,0 +1,78 @@
+test
+test
+test
+test
+test
+test
+1G
+1G
+
+1 GB
+1GB
+0GB
+0GB
+0GB
+0GB
+0GB
+0GB
+0GB
+0GB
+/dev/dm-1 partition 1GB
+0GB
+/dev/dm-1 partition 1GB
+G
+/dev/dm-1 partition 1GB
+0GB
+/dev/dm-1 partition 1GB
+[Debug] 2097148
+0GB
+/dev/dm-1 partition 1GB
+[Debug] 1
+0GB
+0GB
+/dev/dm-1 partition 1GB
+[Debug] 1
+1GB
+/dev/dm-1 partition 1GB
+Total : 1GB
+partition /dev/dm-1 1GB
+file /swap.swp 0GB
+Total : 1GB
+partition /dev/dm-1 2097148 1GB
+file /swap.swp 999996 0GB
+Total : 1GB
+partition /dev/dm-1 2097148 2GB
+file /swap.swp 999996 0GB
+Total : 2GB
+partition /dev/dm-1 2097148 2.00GB
+file /swap.swp 999996 0.95GB
+Total : 0GB
+partition /dev/dm-1 2097148 2.00GB
+file /swap.swp 999996 0.95GB
+Total : 0.95GB
+partition /dev/dm-1 2097148 2.00GB
+file /swap.swp 999996 0.95GB
+Total : GB
+partition /dev/dm-1 2097148 2.00GB
+file /swap.swp 999996 0.95GB
+Total : 2.95GB
+partition /dev/dm-1 2.00GB
+file /swap.swp 0.95GB
+Total : 2.95GB
+partition /dev/dm-1 2.00GB
+file /swap.swp 0.98GB
+Total : 2.98GB
+partition /dev/dm-1 2.00GB 1.40GB
+file /swap.swp 0.98GB 0.00GB
+Total : GB
+Used : GB
+partition /dev/dm-1 2.00GB 1.40GB
+file /swap.swp 0.98GB 0.00GB
+Total : 2.98GB
+Used : 1.40GB
+partition /dev/dm-1 2.00GB 1.40GB
+file /swap.swp 0.98GB 0.00GB
+Total : '2.98'GB, Used : '1.40'GB, Used(%) : '46.98'%
+partition /dev/dm-1 2.00GB 1.40GB
+file /swap.swp 0.98GB 0.00GB
+Total : 2.98GB, Used : 1.40GB, Used(%) : 46.98%

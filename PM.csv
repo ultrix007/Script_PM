@@ -1,0 +1,49 @@
+#!/bin/bash
+
+------------------------------------------
+Script Name,PM.sh
+Sclript Version,0.1a
+------------------------------------------
+Hostname,CentOS10
+Product Manufacturer,VMware, Inc.,System Manufacturer Name
+Product Name,VMware Virtual Platform,System Product Name
+
+CPU Model,Intel(R) Core(TM) 7 150U Intel(R) Core(TM) 7 150U CPU @ 2.6GHz
+Clock Speed,
+Total Core(s),1 0
+
+CPU Socket,1
+Core/Socket,1
+Thread/Core,1
+
+Memory,2G
+Swap,1G
+IP Address,192.168.10.31
+
+OS Information,CentOS Stream 10 (Coughlan)
+Kernel Version,6.12.0-212.el10.x86_64
+Check Date,2026-03-25
+
+------------------------------------------
+Last Boot Date,
+Uptime,1 day
+NTP Sync,mail.innotab.com
+NTP Time Diff,0.000618891
+
+------------------------------------------
+Total Core(s),1 0
+Online Core(s),0
+
+------------------------------------------
+Memory Size,2G
+SWAP Size,1G
+
+------------------------------------------
+Kdump Status,loaded active
+
+------------------------------------------
+Filesystem Check,"[2] / : 34%
+[3] /boot : 23%"
+
+Filesystem Check(>5),"[3] / : 34%[4] /boot : 23%
+"
